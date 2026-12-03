@@ -6,7 +6,7 @@
   "runArgs": ["--platform=linux/amd64"],
   "customizations": {
     "vscode": {
-      "extensions": ["james-yu.latex-workshop"],
+      "extensions": ["james-yu.latex-workshop@10.20.1"],
       "settings": {
         "latex-workshop.latex.autoBuild.run": "onSave",
         "latex-workshop.latex.recipe.default": "latexmk (XeLaTeX) + txt"

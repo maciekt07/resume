@@ -3,7 +3,10 @@ FROM --platform=$TARGETPLATFORM ghcr.io/xu-cheng/texlive-alpine-small@sha256:2f8
 
 COPY .devcontainer/install-tex-packages.sh /tmp/install-tex-packages.sh
 
-RUN apk add --no-cache poppler-utils perl perl-yaml-tiny perl-file-homedir \
+RUN apk add --no-cache \
+      poppler-utils=25.12.0-r1 \
+      perl=5.42.3-r0 \
+      perl-yaml-tiny=1.76-r0 \
+      perl-file-homedir=1.006-r2 \
     && sh /tmp/install-tex-packages.sh \
-    && tlmgr install latexindent \
     && rm /tmp/install-tex-packages.sh
