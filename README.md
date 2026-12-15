@@ -5,13 +5,7 @@ My resume, written in $\LaTeX{}$ and automatically published to my website with 
 ## Compile locally
 
 ```bash
-xelatex resume.tex
-```
-
-or
-
-```bash
-latexmk -xelatex resume.tex
+make pdf
 ```
 
 In VS Code with the LaTeX Workshop extension, the project compiles automatically on save.
