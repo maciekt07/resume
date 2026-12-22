@@ -1,5 +1,5 @@
 #!/bin/sh
-# usage: ./parse.sh [input.pdf] [output.txt]
+# usage: ./scripts/parse.sh [input.pdf] [output.txt]
 
 set -eu
 

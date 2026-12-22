@@ -15,7 +15,7 @@ The optional `.devcontainer` runs the same Docker setup as CI.
 ## Release
 
 ```bash
-sh release.sh
+make release
 ```
 
 Creates and pushes a GitHub tag, triggering the release workflow, which compiles the resume, creates a [GitHub release](https://github.com/maciekt07/resume/releases/latest/), and uploads the PDF to Vercel Blob.

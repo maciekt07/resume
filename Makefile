@@ -11,7 +11,7 @@ pdf: ## Build resume.pdf
 	$(LATEXMK) $(DOC).tex
 
 txt: pdf ## Build PDF and extract text to resume-parsed.txt
-	sh parse.sh $(DOC).pdf $(DOC)-parsed.txt
+	sh scripts/parse.sh $(DOC).pdf $(DOC)-parsed.txt
 
 watch: ## Rebuild continuously on change
 	$(LATEXMK) -pvc -view=none $(DOC).tex
@@ -21,10 +21,10 @@ format: ## Format resume.tex and resume.sty with latexindent
 
 clean: ## Remove build artifacts
 	latexmk -C $(DOC).tex
-	rm -f $(DOC)-parsed.txt
+	rm -f $(DOC)-parsed.txt *.bak0
 
 release: ## Tag and push a release
-	sh release.sh
+	sh scripts/release.sh
 
 help: ## Show this help
 	@awk 'BEGIN {FS = ":.*## "} /^[a-zA-Z_-]+:.*## / {printf "  \033[36m%-8s\033[0m %s\n", $$1, $$2}' $(MAKEFILE_LIST)

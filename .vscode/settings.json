@@ -24,7 +24,7 @@
     {
       "name": "totxt",
       "command": "sh",
-      "args": ["parse.sh", "%DOCFILE%.pdf", "%DOCFILE%-parsed.txt"]
+      "args": ["scripts/parse.sh", "%DOCFILE%.pdf", "%DOCFILE%-parsed.txt"]
     }
   ],
   "latex-workshop.latex.autoBuild.run": "onSave",
